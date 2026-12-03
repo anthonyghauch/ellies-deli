@@ -287,7 +287,8 @@ window.DEMO = {
       .concat([['Coke', 1], ['Coke Zero', 1], ['Diet Coke', 1], ['Sprite', 1],
         ['Arnold Palmer / Arizona Iced Tea', 1], ['Gatorade', 1], ['Celsius', 2]]
         .map(([name, price]) => ({ name, price, description: '', category: 'Drinks', available: true })))
-      .concat([{ name: 'Ice Cream', price: 2, description: '', category: 'Dessert', available: true }]),
+      .concat([['Ice Cream', 2], ['Ice Cream Sandwich', 1]]
+        .map(([name, price]) => ({ name, price, description: '', category: 'Dessert', available: true }))),
   }),
   getQueue: async () => ({ open: true, queue: 3 }),
   placeOrder: async (o) => {

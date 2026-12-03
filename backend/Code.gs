@@ -58,6 +58,7 @@ const SEED_MENU = [
   ['Gatorade', 'Drinks', 1, true, '', '', ''],
   ['Celsius', 'Drinks', 2, true, '', '', ''],
   ['Ice Cream', 'Dessert', 2, true, '', '', ''],
+  ['Ice Cream Sandwich', 'Dessert', 1, true, '', '', ''],
 ];
 
 /* --------------------------------------------------------------------- API */
