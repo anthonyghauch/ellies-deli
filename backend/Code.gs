@@ -49,6 +49,7 @@ const SEED_MENU = [
   ['The Kitchen Sink', 'Sandwiches', 4, true, 'Colby Jack, Pepper Jack, Havarti, Bacon Bits, Pepperoni, Ham, Jalapeños', 590, 32],
   ['The Nutellie', 'Sandwiches', 1, true, 'Toasted Nutella', 240, 5],
   ['The Duke', 'Sandwiches', 2, true, 'Toasted Nutella, Bacon Bits', 300, 11],
+  ['The Meat Lover', 'Sandwiches', 3, true, 'Colby Jack, Ham, Pepperoni, Bacon Bits', 420, 23],
   ['Coke', 'Drinks', 1, true, '', '', ''],
   ['Coke Zero', 'Drinks', 1, true, '', '', ''],
   ['Diet Coke', 'Drinks', 1, true, '', '', ''],

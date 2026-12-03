@@ -28,10 +28,10 @@
     width: 8.5in; height: 11in; margin: 0 auto 24px; background: var(--white); overflow: hidden;
     display: flex; flex-direction: column; box-shadow: 0 4px 24px rgba(0,0,0,.12);
   }
-  .top { background: var(--green); padding: .3in .5in .26in; }
+  .top { background: var(--green); padding: .2in .5in .18in; }
   .top .plaque { padding: .18in .2in .16in; border-width: 3px; }
-  .top .plaque .logo { font-size: 62px; }
-  .top .plaque .ln + .ln { margin-top: 12px; }
+  .top .plaque .logo { font-size: 54px; }
+  .top .plaque .ln + .ln { margin-top: 9px; }
   .top .plaque .tag { font-size: 19px; margin-top: 12px; }
   .top .plaque .charity { margin: 6px 0 0; color: var(--tan); font-size: 15px; font-weight: 700; letter-spacing: .1em; }
 
@@ -60,7 +60,7 @@
   .deal .t { font: 700 26px/1.1 var(--display); letter-spacing: .04em; color: var(--green-dark); }
   .deal .d { font-size: 17px; margin-top: 3px; }
   .menu { flex: 1; margin: 0 .6in; border-top: 2px solid var(--green-line); padding-top: .12in; }
-  .menu h3 { font: 700 22px/1 var(--display); letter-spacing: .04em; color: var(--green); margin: 0 0 10px; }
+  .menu h3 { font: 700 22px/1 var(--display); letter-spacing: .04em; color: var(--green); margin: 0 0 7px; }
   .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3px .35in; }
   .it { display: grid; grid-template-columns: 1fr auto; column-gap: 8px; align-content: start; }
   .it b { font-size: 16px; }
@@ -71,7 +71,7 @@
   .drinks b { color: var(--green); }
   .drinks.dessert { margin-top: 3px; }
 
-  .foot { background: var(--green); color: var(--tan); text-align: center; padding: .15in; font-size: 15px; font-weight: 700; letter-spacing: .04em; }
+  .foot { background: var(--green); color: var(--tan); text-align: center; padding: .12in; font-size: 15px; font-weight: 700; letter-spacing: .04em; }
 
   /* ?clean=1 shows just the poster (used to make the PNG version) */
   body.clean { background: var(--white); }
@@ -153,6 +153,7 @@ const MENU = [
   ['The Kitchen Sink', 4, 'Colby Jack, Pepper Jack, Havarti, Bacon Bits, Pepperoni, Ham, Jalapeños', 590, 32],
   ['The Nutellie', 1, 'Toasted Nutella', 240, 5],
   ['The Duke', 2, 'Toasted Nutella, Bacon Bits', 300, 11],
+  ['The Meat Lover', 3, 'Colby Jack, Ham, Pepperoni, Bacon Bits', 420, 23],
 ];
 const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 document.getElementById('menu').innerHTML = MENU.map(([n, p, d, cal, pro]) =>
